@@ -1,106 +1,79 @@
-# Blueline Intelligence Agency - Modern Website
+# Blueline Intelligence Agency Website
 
-A modern, responsive website for the Blueline Intelligence Agency, featuring professional investigation services with a clean, contemporary design.
+Professional investigation services website for Blueline Intelligence Agency, a licensed private detective agency in Maryland.
 
-## Features
+## 🚀 Quick Start
 
-### 🎨 Modern Design
-- Clean, professional layout with modern typography
-- Responsive design that works on all devices
-- Smooth animations and hover effects
-- Professional color scheme with blue accents
+### Prerequisites
+- Node.js (version 16 or higher)
+- npm or yarn
 
-### 📱 Mobile-First Responsive
-- Fully responsive design for mobile, tablet, and desktop
-- Mobile hamburger navigation menu
-- Touch-friendly interface elements
-- Optimized for all screen sizes
+### Installation
 
-### ⚡ Interactive Elements
-- Smooth scrolling navigation
-- Animated service cards with hover effects
-- Contact form with validation
-- Scroll progress indicator
-- Fade-in animations on scroll
+1. Install dependencies:
+```bash
+npm install
+```
 
-### 🔧 Technical Features
-- Semantic HTML5 structure
-- Modern CSS with Flexbox and Grid
-- Vanilla JavaScript (no dependencies)
-- Font Awesome icons
-- Google Fonts (Inter)
-- Cross-browser compatible
+2. Start development server:
+```bash
+npm run dev
+```
 
-## File Structure
+3. Open your browser and visit `http://localhost:3000`
+
+## 📋 Available Scripts
+
+- `npm run dev` - Start development server with hot reload
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build locally
+- `npm run serve` - Serve production build on port 3000
+- `npm start` - Alias for `npm run dev`
+
+## 🏗️ Project Structure
 
 ```
-/
 ├── index.html          # Main HTML file
-├── styles.css          # CSS styles and responsive design
+├── styles.css          # CSS styles
 ├── script.js           # JavaScript functionality
-└── README.md           # This file
+├── package.json        # Dependencies and scripts
+├── vite.config.js      # Vite configuration
+└── README.md          # This file
 ```
 
-## Services Featured
+## 🎨 Features
 
-1. **Infidelity Investigations**
-   - Discreet surveillance
-   - Court-admissible evidence
-   - Neutral third-party collection
+- **Modern Design**: Contemporary UI with glassmorphism effects
+- **Responsive**: Mobile-first design that works on all devices
+- **Interactive**: Smooth animations and hover effects
+- **Professional**: Trust indicators and credentials display
+- **Fast**: Optimized performance with Vite
+- **Accessible**: Semantic HTML and keyboard navigation
 
-2. **Child Custody Investigations**
-   - Comprehensive assessments
-   - Fact-based reporting
-   - Child welfare focus
+## 🛠️ Development
 
-3. **Insurance Fraud & Surveillance**
-   - Fraud detection
-   - Legal compliance
-   - Industry partnership
+The project uses Vite as the build tool, which provides:
+- Fast hot module replacement (HMR)
+- Optimized builds
+- Modern ES modules support
+- Built-in TypeScript support (if needed)
 
-## Contact Information
+## 📱 Services
 
-- **Address**: 4725 Dorsey Hall Road Suite A, Ellicott City, MD 21043
-- **Email**: Bluelineintellagency@gmail.com
+- Infidelity Investigations
+- Child Custody Investigations  
+- Insurance Fraud & Surveillance
+
+## 📞 Contact
+
 - **Phone**: (410) 935-5981
-- **Hours**: Monday – Friday, 7am – 6pm
+- **Email**: Bluelineintellagency@gmail.com
+- **Address**: 4725 Dorsey Hall Road Suite A, Ellicott City, MD 21043
 
-## Licensing
+## 📄 License
 
-- Maryland State Private Detective Agency License #25PLU-PD599551
-- Limited Liability Company in Maryland - W25918491
-
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers
-
-## Setup Instructions
-
-1. Download all files to a directory
-2. Open `index.html` in a web browser
-3. No build process or dependencies required
-
-## Customization
-
-The website is built with modern web standards and can be easily customized:
-
-- **Colors**: Modify CSS custom properties in `styles.css`
-- **Content**: Update text content in `index.html`
-- **Animations**: Adjust timing and effects in `styles.css` and `script.js`
-- **Layout**: Modify grid and flexbox properties in `styles.css`
-
-## Performance
-
-- Optimized images and assets
-- Minimal JavaScript footprint
-- Efficient CSS with modern layout techniques
-- Fast loading times
-- SEO-friendly structure
+Maryland State Private Detective Agency License #25PLU-PD599551
 
 ---
 
-Built with ❤️ for the Blueline Intelligence Agency
+© 2024 Blueline Intelligence Agency. All rights reserved.

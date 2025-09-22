@@ -6,15 +6,25 @@
     <title>Blueline Intelligence Agency - Professional Investigation Services</title>
     <meta name="description" content="Professional investigation services including infidelity investigations, child custody assessments, and insurance fraud surveillance. Licensed in Maryland with 28+ years of law enforcement experience.">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <h2>Blueline Intelligence Agency</h2>
+                <div class="logo-container">
+                    <div class="logo-image">
+                        <img src="assets/images/logo.png" alt="Blueline Intelligence Agency Logo" class="logo-img">
+                    </div>
+                    <div class="logo-text">
+                        <h2>Blueline Intelligence Agency</h2>
+                        <span class="logo-tagline">Professional Investigation Services</span>
+                    </div>
+                </div>
             </div>
             <div class="nav-menu" id="nav-menu">
                 <a href="#home" class="nav-link">Home</a>
@@ -32,26 +42,75 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-pattern"></div>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
         <div class="hero-container">
             <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-shield-check"></i>
+                    <span>Licensed & Professional</span>
+                </div>
                 <h1 class="hero-title">
-                    Professional Investigation Services
-                    <span class="highlight">You Can Trust</span>
+                    <span class="title-line">Professional Investigation</span>
+                    <span class="title-line highlight">Services You Can Trust</span>
                 </h1>
                 <p class="hero-description">
                     Licensed private detective agency with over 28 years of law enforcement experience. 
                     We provide discreet, professional investigation services to help you make informed decisions.
                 </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">28+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Discreet</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Available</span>
+                    </div>
+                </div>
                 <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Get Started</a>
-                    <a href="#services" class="btn btn-secondary">Our Services</a>
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn btn-secondary">
+                        <span>Our Services</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
                 </div>
             </div>
-            <div class="hero-image">
+            <div class="hero-visual">
                 <div class="hero-card">
-                    <i class="fas fa-shield-alt"></i>
-                    <h3>Licensed & Professional</h3>
-                    <p>Maryland State Private Detective Agency License #25PLU-PD599551</p>
+                    <div class="card-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Licensed & Professional</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Maryland State Private Detective Agency License</p>
+                        <div class="license-number">#25PLU-PD599551</div>
+                    </div>
+                    <div class="card-footer">
+                        <div class="trust-indicators">
+                            <div class="indicator">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Licensed</span>
+                            </div>
+                            <div class="indicator">
+                                <i class="fas fa-lock"></i>
+                                <span>Confidential</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -61,45 +120,88 @@
     <section id="services" class="services">
         <div class="container">
             <div class="section-header">
-                <h2>Our Services</h2>
-                <p>Professional investigation services tailored to your specific needs</p>
+                <div class="section-badge">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Our Services</span>
+                </div>
+                <h2>Professional Investigation Services</h2>
+                <p>Tailored solutions for your specific needs with over 28 years of law enforcement expertise</p>
             </div>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-heart-broken"></i>
+                    <div class="service-card-inner">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-heart-broken"></i>
+                            </div>
+                            <div class="service-number">01</div>
+                        </div>
+                        <div class="service-content">
+                            <h3>Infidelity Investigations</h3>
+                            <p>Discreet and impartial documentation to support your case. Our evidence collection is conducted by neutral third parties, ensuring its admissibility in court proceedings.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i>Discreet surveillance</li>
+                                <li><i class="fas fa-check"></i>Court-admissible evidence</li>
+                                <li><i class="fas fa-check"></i>Neutral third-party collection</li>
+                            </ul>
+                        </div>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">
+                                <span>Learn More</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <h3>Infidelity Investigations</h3>
-                    <p>Discreet and impartial documentation to support your case. Our evidence collection is conducted by neutral third parties, ensuring its admissibility in court proceedings.</p>
-                    <ul class="service-features">
-                        <li>Discreet surveillance</li>
-                        <li>Court-admissible evidence</li>
-                        <li>Neutral third-party collection</li>
-                    </ul>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-child"></i>
+                    <div class="service-card-inner">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-child"></i>
+                            </div>
+                            <div class="service-number">02</div>
+                        </div>
+                        <div class="service-content">
+                            <h3>Child Custody Investigations</h3>
+                            <p>Comprehensive assessments of care and environment provided to your child. We deliver fact-based reports to reinforce your legal position and safeguard your child's best interests.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i>Comprehensive assessments</li>
+                                <li><i class="fas fa-check"></i>Fact-based reporting</li>
+                                <li><i class="fas fa-check"></i>Child welfare focus</li>
+                            </ul>
+                        </div>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">
+                                <span>Learn More</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <h3>Child Custody Investigations</h3>
-                    <p>Comprehensive assessments of care and environment provided to your child. We deliver fact-based reports to reinforce your legal position and safeguard your child's best interests.</p>
-                    <ul class="service-features">
-                        <li>Comprehensive assessments</li>
-                        <li>Fact-based reporting</li>
-                        <li>Child welfare focus</li>
-                    </ul>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-search"></i>
+                    <div class="service-card-inner">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="service-number">03</div>
+                        </div>
+                        <div class="service-content">
+                            <h3>Insurance Fraud & Surveillance</h3>
+                            <p>Discreet, accurate, and legally compliant surveillance to identify fraudulent claims. We serve as a reliable partner in your anti-fraud initiatives.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i>Fraud detection</li>
+                                <li><i class="fas fa-check"></i>Legal compliance</li>
+                                <li><i class="fas fa-check"></i>Industry partnership</li>
+                            </ul>
+                        </div>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">
+                                <span>Learn More</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <h3>Insurance Fraud & Surveillance</h3>
-                    <p>Discreet, accurate, and legally compliant surveillance to identify fraudulent claims. We serve as a reliable partner in your anti-fraud initiatives.</p>
-                    <ul class="service-features">
-                        <li>Fraud detection</li>
-                        <li>Legal compliance</li>
-                        <li>Industry partnership</li>
-                    </ul>
                 </div>
             </div>
         </div>
@@ -109,45 +211,85 @@
     <section id="about" class="about">
         <div class="container">
             <div class="about-content">
-                <div class="about-text">
-                    <h2>About Robert Wells</h2>
-                    <p class="about-intro">
-                        Thank you for considering the Blueline Intelligence Agency. I'm Robert Wells, a dedicated professional with over 28 years in law enforcement, specializing in investigations, special operations, intelligence, and high-profile protective services.
-                    </p>
-                    <div class="expertise">
-                        <h3>My Expertise Includes:</h3>
-                        <ul>
-                            <li>Background investigations</li>
-                            <li>Surveillance operations</li>
-                            <li>Counter-surveillance</li>
-                            <li>Federal, state, and local agency collaboration</li>
-                        </ul>
+                <div class="about-main">
+                    <div class="section-header">
+                        <div class="section-badge">
+                            <i class="fas fa-user-shield"></i>
+                            <span>About Us</span>
+                        </div>
+                        <h2>Meet Robert Wells</h2>
+                        <p>Dedicated professional with over 28 years of law enforcement experience</p>
                     </div>
-                    <div class="personal-info">
-                        <p>
-                            Beyond my professional endeavors, I'm a devoted husband and father of two. Since relocating to Maryland from upstate New York in 1995, my wife and I have been active small business owners, deeply committed to investing in and serving our community.
-                        </p>
-                    </div>
-                    <div class="commitment">
-                        <h3>Our Commitment</h3>
-                        <p>At Blueline Intelligence Agency, we are committed to delivering accurate and actionable information while strictly adhering to legal, ethical, and moral standards.</p>
+                    <div class="about-text">
+                        <div class="about-intro">
+                            <p>
+                                Thank you for considering the Blueline Intelligence Agency. I'm Robert Wells, a dedicated professional with over 28 years in law enforcement, specializing in investigations, special operations, intelligence, and high-profile protective services.
+                            </p>
+                        </div>
+                        <div class="about-grid">
+                            <div class="about-card">
+                                <div class="card-icon">
+                                    <i class="fas fa-search-plus"></i>
+                                </div>
+                                <h3>My Expertise</h3>
+                                <ul>
+                                    <li>Background investigations</li>
+                                    <li>Surveillance operations</li>
+                                    <li>Counter-surveillance</li>
+                                    <li>Federal, state, and local agency collaboration</li>
+                                </ul>
+                            </div>
+                            <div class="about-card">
+                                <div class="card-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <h3>Personal Commitment</h3>
+                                <p>
+                                    Beyond my professional endeavors, I'm a devoted husband and father of two. Since relocating to Maryland from upstate New York in 1995, my wife and I have been active small business owners, deeply committed to investing in and serving our community.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="commitment-card">
+                            <div class="commitment-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="commitment-content">
+                                <h3>Our Commitment</h3>
+                                <p>At Blueline Intelligence Agency, we are committed to delivering accurate and actionable information while strictly adhering to legal, ethical, and moral standards.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div class="about-credentials">
-                    <div class="credential-card">
+                    <div class="credentials-header">
                         <h3>Licensing & Credentials</h3>
-                        <div class="credential-item">
-                            <i class="fas fa-certificate"></i>
-                            <div>
-                                <strong>Maryland State Private Detective Agency License</strong>
-                                <span>#25PLU-PD599551</span>
+                        <p>Fully licensed and certified for your peace of mind</p>
+                    </div>
+                    <div class="credential-cards">
+                        <div class="credential-card">
+                            <div class="credential-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="credential-content">
+                                <h4>Maryland State Private Detective Agency License</h4>
+                                <span class="credential-number">#25PLU-PD599551</span>
+                                <div class="credential-status">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Active</span>
+                                </div>
                             </div>
                         </div>
-                        <div class="credential-item">
-                            <i class="fas fa-building"></i>
-                            <div>
-                                <strong>Limited Liability Company</strong>
-                                <span>Maryland - W25918491</span>
+                        <div class="credential-card">
+                            <div class="credential-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="credential-content">
+                                <h4>Limited Liability Company</h4>
+                                <span class="credential-number">Maryland - W25918491</span>
+                                <div class="credential-status">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Active</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -160,68 +302,125 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="section-header">
-                <h2>Contact Us</h2>
-                <p>Interested in working together? We can't wait to hear from you!</p>
+                <div class="section-badge">
+                    <i class="fas fa-phone"></i>
+                    <span>Contact Us</span>
+                </div>
+                <h2>Get in Touch</h2>
+                <p>Ready to discuss your investigation needs? We're here to help with professional, discreet service.</p>
             </div>
             <div class="contact-content">
-                <div class="contact-form-container">
+                <div class="contact-form-section">
+                    <div class="form-header">
+                        <h3>Send us a Message</h3>
+                        <p>Fill out the form below and we'll get back to you within 24 hours</p>
+                    </div>
                     <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="firstName">First Name *</label>
-                            <input type="text" id="firstName" name="firstName" required>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
                         </div>
                         <div class="form-group">
-                            <label for="lastName">Last Name *</label>
-                            <input type="text" id="lastName" name="lastName" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email *</label>
+                            <label for="email">Email Address *</label>
                             <input type="email" id="email" name="email" required>
                         </div>
                         <div class="form-group">
-                            <label for="message">Message *</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Please describe your investigation needs..."></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
                     </form>
                 </div>
-                <div class="contact-info">
-                    <div class="contact-card">
-                        <h3>Get in Touch</h3>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <strong>Address</strong>
+                <div class="contact-info-section">
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <h3>Visit Our Office</h3>
+                            </div>
+                            <div class="card-content">
                                 <p>4725 Dorsey Hall Road Suite A<br>Ellicott City, MD 21043</p>
+                                <a href="#" class="map-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span>View on Map</span>
+                                </a>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <strong>Email</strong>
+                        <div class="contact-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <h3>Email Us</h3>
+                            </div>
+                            <div class="card-content">
                                 <p>Bluelineintellagency@gmail.com</p>
+                                <a href="mailto:Bluelineintellagency@gmail.com" class="email-link">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <span>Send Email</span>
+                                </a>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <strong>Phone</strong>
+                        <div class="contact-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <h3>Call Us</h3>
+                            </div>
+                            <div class="card-content">
                                 <p>(410) 935-5981</p>
+                                <a href="tel:+14109355981" class="phone-link">
+                                    <i class="fas fa-phone"></i>
+                                    <span>Call Now</span>
+                                </a>
                             </div>
                         </div>
                     </div>
-                    <div class="hours-card">
-                        <h3>Business Hours</h3>
-                        <div class="hours-item">
-                            <span>Monday – Friday</span>
-                            <span>7am – 6pm</span>
+                    <div class="business-info">
+                        <div class="hours-card">
+                            <h3>Business Hours</h3>
+                            <div class="hours-list">
+                                <div class="hours-item">
+                                    <span class="day">Monday – Friday</span>
+                                    <span class="time">7:00 AM – 6:00 PM</span>
+                                </div>
+                                <div class="hours-item">
+                                    <span class="day">Saturday</span>
+                                    <span class="time">By Appointment</span>
+                                </div>
+                                <div class="hours-item">
+                                    <span class="day">Sunday</span>
+                                    <span class="time">Emergency Only</span>
+                                </div>
+                            </div>
                         </div>
-                        <div class="social-links">
-                            <h4>Follow Us</h4>
-                            <div class="social-icons">
-                                <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
-                                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <div class="social-card">
+                            <h3>Follow Us</h3>
+                            <div class="social-links">
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-facebook"></i>
+                                    <span>Facebook</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-twitter"></i>
+                                    <span>Twitter</span>
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -234,13 +433,54 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-logo">
-                    <h3>Blueline Intelligence Agency</h3>
-                    <p>Professional Investigation Services</p>
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <i class="fas fa-shield-alt"></i>
+                            <h3>Blueline Intelligence Agency</h3>
+                        </div>
+                        <p>Professional Investigation Services you can trust. Licensed and experienced private detective agency serving Maryland and surrounding areas.</p>
+                        <div class="footer-credentials">
+                            <span class="credential">Licensed Private Detective Agency</span>
+                            <span class="credential">Maryland License #25PLU-PD599551</span>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h4>Services</h4>
+                            <ul>
+                                <li><a href="#services">Infidelity Investigations</a></li>
+                                <li><a href="#services">Child Custody Investigations</a></li>
+                                <li><a href="#services">Insurance Fraud & Surveillance</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Company</h4>
+                            <ul>
+                                <li><a href="#about">About Us</a></li>
+                                <li><a href="#about">Robert Wells</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Contact Info</h4>
+                            <ul>
+                                <li><i class="fas fa-map-marker-alt"></i> Ellicott City, MD</li>
+                                <li><i class="fas fa-phone"></i> (410) 935-5981</li>
+                                <li><i class="fas fa-envelope"></i> Bluelineintellagency@gmail.com</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
-                <div class="footer-info">
-                    <p>&copy; 2024 Blueline Intelligence Agency. All rights reserved.</p>
-                    <p>Licensed Private Detective Agency in Maryland</p>
+                <div class="footer-bottom">
+                    <div class="footer-copyright">
+                        <p>&copy; 2024 Blueline Intelligence Agency. All rights reserved.</p>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Licensing Information</a>
+                    </div>
                 </div>
             </div>
         </div>

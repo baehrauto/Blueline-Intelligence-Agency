@@ -1,0 +1,36 @@
+{
+  "name": "blueline-intelligence-agency",
+  "version": "1.0.0",
+  "description": "Professional Investigation Services Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview --port 3000",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "private-detective",
+    "investigation-services",
+    "law-enforcement",
+    "maryland",
+    "professional-services"
+  ],
+  "author": "Blueline Intelligence Agency",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.6"
+  },
+  "dependencies": {
+    "aos": "^2.3.4"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
