@@ -35,5 +35,6 @@
       "src": "/(.*)",
       "dest": "/index.html"
     }
-  ]
+  ],
+  "alias": ["bluelineintellagency.com", "www.bluelineintellagency.com"]
 }
