@@ -149,14 +149,24 @@ class BluelineAgency {
             // Enhanced validation
             if (!this.validateForm(data)) return;
             
-            // Simulate form submission with loading state
+            // Show loading state
             this.showFormLoading(true);
             
+            // For now, use mailto as a working solution
+            const subject = `Contact Form Submission from ${data.firstName} ${data.lastName}`;
+            const body = `Name: ${data.firstName} ${data.lastName}\nEmail: ${data.email}\n\nMessage:\n${data.message}`;
+            
+            const mailtoLink = `mailto:greg@autera.us?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            
+            // Open email client
+            window.location.href = mailtoLink;
+            
+            // Show success message and reset form
             setTimeout(() => {
-                this.showNotification('Thank you for your message! We will get back to you within 24 hours.', 'success');
+                this.showNotification('Your email client should open with a pre-filled message. Please send the email to complete your inquiry.', 'success');
                 contactForm.reset();
                 this.showFormLoading(false);
-            }, 2000);
+            }, 1000);
         });
     }
 
