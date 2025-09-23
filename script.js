@@ -504,57 +504,6 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.classList.add('loaded');
 });
 
-// Add CSS for form validation states
-const formValidationStyles = document.createElement('style');
-formValidationStyles.textContent = `
-    .form-group.focused label {
-        color: var(--primary-color);
-        transform: translateY(-2px);
-    }
-    
-    .form-group.focused input,
-    .form-group.focused textarea {
-        border-color: var(--primary-color);
-        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
-    }
-    
-    .form-group input.error,
-    .form-group textarea.error {
-        border-color: var(--error-color);
-        box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
-    }
-    
-    .form-group input.valid,
-    .form-group textarea.valid {
-        border-color: var(--success-color);
-        box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
-    }
-    
-    .field-error {
-        color: var(--error-color);
-        font-size: 0.85rem;
-        margin-top: 0.25rem;
-        display: block;
-    }
-    
-    .form-group label {
-        transition: all 0.3s ease;
-    }
-    
-    .nav-open {
-        overflow: hidden;
-    }
-    
-    .service-card {
-        cursor: pointer;
-    }
-    
-    .service-card:active {
-        transform: translateY(-4px) scale(0.98) !important;
-    }
-`;
-
-document.head.appendChild(formValidationStyles);
 
 // Add CSS for notification animations
 const notificationStyles = document.createElement('style');
